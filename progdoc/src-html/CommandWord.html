@@ -1,0 +1,99 @@
+<!DOCTYPE HTML>
+<html lang="fr">
+<head>
+<title>Source code</title>
+<link rel="stylesheet" type="text/css" href="../stylesheet.css" title="Style">
+</head>
+<body>
+<main role="main">
+<div class="sourceContainer">
+<pre><span class="sourceLineNo">001</span><a id="line.1"></a>
+<span class="sourceLineNo">002</span><a id="line.2">/**</a>
+<span class="sourceLineNo">003</span><a id="line.3"> * Representation de toute les commandes valides pour le jeu.</a>
+<span class="sourceLineNo">004</span><a id="line.4"> */</a>
+<span class="sourceLineNo">005</span><a id="line.5">public enum CommandWord</a>
+<span class="sourceLineNo">006</span><a id="line.6">{</a>
+<span class="sourceLineNo">007</span><a id="line.7">    GO("go"), QUIT("quit"), HELP("help"), INVENTORY("inventory"), EAT("eat"), LOOK("look"), TAKE("take"), DROP("drop"), TEST("test"), BACK("back"), CHARGE("charge"), FIRE("fire"), OPEN("open"), CLOSE("close"), ALEA("alea"), TALK("talk"),MOVE("move"), UNKNOWN("?");</a>
+<span class="sourceLineNo">008</span><a id="line.8">    </a>
+<span class="sourceLineNo">009</span><a id="line.9">    private String aCommandString; // commande sous forme de chaine de caracteres</a>
+<span class="sourceLineNo">010</span><a id="line.10">    </a>
+<span class="sourceLineNo">011</span><a id="line.11">    /**</a>
+<span class="sourceLineNo">012</span><a id="line.12">     * Constructeur qui initialise avec le mot correspondant a la commande</a>
+<span class="sourceLineNo">013</span><a id="line.13">     * @param pCommandString prend une la string de la commande en parametre.</a>
+<span class="sourceLineNo">014</span><a id="line.14">     */</a>
+<span class="sourceLineNo">015</span><a id="line.15">    CommandWord (final String pCommandString){</a>
+<span class="sourceLineNo">016</span><a id="line.16">        this.aCommandString = pCommandString;</a>
+<span class="sourceLineNo">017</span><a id="line.17">    }</a>
+<span class="sourceLineNo">018</span><a id="line.18">    </a>
+<span class="sourceLineNo">019</span><a id="line.19">    /**</a>
+<span class="sourceLineNo">020</span><a id="line.20">     * @return retourne la commande sous forme de String</a>
+<span class="sourceLineNo">021</span><a id="line.21">     */</a>
+<span class="sourceLineNo">022</span><a id="line.22">    public String toString(){</a>
+<span class="sourceLineNo">023</span><a id="line.23">        return this.aCommandString;</a>
+<span class="sourceLineNo">024</span><a id="line.24">    }</a>
+<span class="sourceLineNo">025</span><a id="line.25">}</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</pre>
+</div>
+</main>
+</body>
+</html>

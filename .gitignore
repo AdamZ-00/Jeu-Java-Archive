@@ -1,0 +1,8 @@
+*.class
+*.ctxt
+
+backup/
++libs/
+
+.DS_Store
+Thumbs.db

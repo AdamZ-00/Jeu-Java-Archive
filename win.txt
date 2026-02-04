@@ -1,0 +1,28 @@
+go east
+take key1
+go east
+take potion
+eat potion
+go east
+go south
+take key2
+back
+go east 
+take beamer
+charge
+open down
+go down
+go down
+go down 
+open down 
+go down
+go down
+drop key1
+drop key2
+take tresor
+fire
+go west
+go west
+go west 
+go west
+

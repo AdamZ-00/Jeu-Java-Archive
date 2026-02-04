@@ -1,0 +1,38 @@
+go up
+go down
+go east
+talk Friend
+go east
+go east
+go east
+take beamer
+fire
+charge
+back
+back
+go north
+go south
+help
+inventory
+eat
+look
+take 
+drop
+test
+back y
+charge 
+fire
+open 
+close
+alea
+eat d
+look h
+take d
+drop f
+test d
+charge d
+fire d
+open f
+close d
+alea 2
+quit

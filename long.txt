@@ -1,0 +1,91 @@
+talk Guest
+talk Adult
+go up
+talk Adventurer
+go down
+back
+go down
+go east
+talk Friend
+take key1
+drop key1
+take Key1
+look
+inventory
+go east
+take sword 
+take potion
+eat potion 
+drop potion
+talk Merchant1
+talk Merchant2
+go east
+take shield
+drop shield
+take shield
+take bow
+talk Merchant3
+talk
+talk g
+talk Merchant4
+go east
+back
+go south
+take key2
+go north
+go east
+take beamer
+charge 
+fire
+open down
+go up 
+go down
+go down
+go down
+go down
+open down
+go down
+close up 
+go up
+go down
+take tresor
+drop tresor
+fire
+go west
+go west
+charge
+f
+help
+help f
+drop
+drop g
+move 
+move d
+charge f
+test d
+test
+go
+go d
+back f
+alea 2
+alea
+inventory
+inventory d
+look
+look f
+take 
+take d
+eat
+eat d
+fire
+fire d
+talk f
+talk 
+close 
+close d
+open d
+open
+quit d
+quit
+
+
